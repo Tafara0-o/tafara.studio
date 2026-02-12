@@ -8,7 +8,7 @@ My work interrogates **masculinity, vulnerability, and the right to complexity**
 
 I work deliberately with newspaper cutouts and textual fragments, embedding overlooked stories within portraiture. By doing so, **the archive becomes a living, breathing context for the body before us**. This creates a dialogue between individual humanity and institutional narrative.
 
-My recent series *Madzimambo/Malords* positions Black men as sovereigns, wearing European regalia in Renaissance compositions, commanding gallery walls with the dignity they have always deserved. I want viewers to see not pathology or stereotype, but full human beings allowed the complexity of emotion without judgment or shame. lkjljlh
+My recent series *Madzimambo/Malords* positions Black men as sovereigns, wearing European regalia in Renaissance compositions, commanding gallery walls with the dignity they have always deserved. I want viewers to see not pathology or stereotype, but full human beings allowed the complexity of emotion without judgment or shame. 
 
 My practice spans charcoal, pastels, paint, and botanical drawing. I work iteratively, grounded in the belief that artistic voice emerges through repetition, ethical questioning, and willingness to evolve.
 
